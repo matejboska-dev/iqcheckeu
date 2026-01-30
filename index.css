@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 188 83% 76%;
+    --foreground: 198 64% 21%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 198 64% 21%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 198 64% 21%;
+
+    --primary: 205 47% 43%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 200 64% 60%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 197 86% 74%;
+    --muted-foreground: 198 64% 21%;
+
+    --accent: 188 83% 76%;
+    --accent-foreground: 198 64% 21%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 200 64% 85%;
+    --input: 200 64% 85%;
+    --ring: 205 47% 43%;
+
+    --radius: 0.75rem;
+
+    --hero-gradient-from: 198 64% 21%;
+    --hero-gradient-to: 205 47% 43%;
+    
+    --test-background: 188 83% 96%;
+  }
+
+  .dark {
+    --background: 198 64% 21%;
+    --foreground: 188 83% 76%;
+
+    --card: 205 47% 30%;
+    --card-foreground: 188 83% 76%;
+
+    --popover: 198 64% 21%;
+    --popover-foreground: 188 83% 76%;
+
+    --primary: 200 64% 60%;
+    --primary-foreground: 198 64% 21%;
+
+    --secondary: 205 47% 43%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 205 47% 35%;
+    --muted-foreground: 197 86% 74%;
+
+    --accent: 197 86% 74%;
+    --accent-foreground: 198 64% 21%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 205 47% 35%;
+    --input: 205 47% 35%;
+    --ring: 200 64% 60%;
+    
+    --hero-gradient-from: 198 64% 15%;
+    --hero-gradient-to: 205 47% 35%;
+    
+    --test-background: 198 64% 18%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
